@@ -13,3 +13,4 @@
 - [08 苏菲家宽](airport-reviews/2026-09-学生党机场对比/08-苏菲家宽.md)
 - [09 iKuuu VPN](airport-reviews/2026-09-学生党机场对比/09-iKuuu-VPN.md)
 - [10 MESL](airport-reviews/2026-09-学生党机场对比/10-MESL.md)
+- [11 MarsLink 火星链](airport-reviews/2026-09-学生党机场对比/11-MarsLink.md)

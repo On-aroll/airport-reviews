@@ -7,7 +7,7 @@
 ### [在线阅读（网页版）](https://on-aroll.github.io/airport-reviews/)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-2E6E8E)](LICENSE)
-[![文章 11 篇](https://img.shields.io/badge/文章-11%20篇-E8612C)](#系列)
+[![文章 12 篇](https://img.shields.io/badge/文章-12%20篇-E8612C)](#系列)
 
 </div>
 
@@ -17,11 +17,17 @@
 
 自费试用、面向学生党的机场（网络服务）横向对比与单站评测。**含邀请返佣链接，建议自行比价。**
 
+## 新增 MarsLink 火星链详评
+
+**2026-11-26 更新** · MarsLink 提供约 ¥29 起的时长套餐和不限期流量包，官方客户端支持 Git / SSH、SOCKS5 和虚拟网卡代理。新篇展开比较六档价格、多系统设备名额、iOS 套餐同步与实际使用方法，适合经常查资料、拉代码或需要备用连接的人先了解。
+
+[阅读 MarsLink 详评](airport-reviews/2026-09-学生党机场对比/11-MarsLink.md) · [官方网址](https://web.marslinkvpn.com/register?share_id=f85cd530-5714-4741-9f63-0f7789b43886)
+
 ## 系列
 
 | 系列 | 时间 | 篇数 | 说明 |
 | --- | --- | --- | --- |
-| [学生党机场对比](airport-reviews/2026-09-学生党机场对比/README.md) | 2026 年 9 月，11 月补录 | 11 | 6 家机场详评 + 7 家备选池 + 2 篇另册 + 2 篇待实测补录，含打分口径、机制解释、避坑清单与 30 分钟自测法 |
+| [学生党机场对比](airport-reviews/2026-09-学生党机场对比/README.md) | 2026 年 9 月，11 月补录 | 12 | 6 家机场详评 + 7 家备选池 + 2 篇另册 + 3 篇待实测补录，含打分口径、机制解释、避坑清单与 30 分钟自测法 |
 
 ### 学生党机场对比 · 篇目
 
@@ -38,6 +44,7 @@
 | 08 | [苏菲家宽](airport-reviews/2026-09-学生党机场对比/08-苏菲家宽.md) | 另册 · 真住宅 IP，20 人拼一辆车 |
 | 09 | [iKuuu VPN](airport-reviews/2026-09-学生党机场对比/09-iKuuu-VPN.md) | 待实测 · 日本免费节点、VIP 日包与月付 |
 | 10 | [MESL](airport-reviews/2026-09-学生党机场对比/10-MESL.md) | 待实测 · 多端官方 App、Apple TV 与 OpenWrt |
+| 11 | [MarsLink 火星链](airport-reviews/2026-09-学生党机场对比/11-MarsLink.md) | 待实测 · 双计费、Git / SSH 与虚拟网卡代理 |
 
 ## 约定
 
