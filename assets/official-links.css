@@ -12,6 +12,7 @@
   color: var(--entry-ink);
 }
 .official-entry .official-entry__label, .official-directory .official-entry__label { margin: 0 0 12px; font-size: 1.05rem; }
+.official-entry .official-entry__label strong, .official-directory .official-entry__label strong { color: var(--entry-ink); }
 .official-entry .official-entry__action { margin: 0; }
 .official-entry a.official-cta, .official-directory a.official-cta {
   display: inline-flex;
@@ -28,6 +29,7 @@
   text-align: center;
 }
 .official-entry a.official-cta:hover, .official-directory a.official-cta:hover { background: #92300e; }
+.official-entry a.official-cta strong, .official-directory a.official-cta strong { color: inherit; }
 .official-entry a:focus-visible, .official-directory a:focus-visible { outline: 3px solid #206982; outline-offset: 4px; }
 .official-entry .official-entry__domain { margin: 10px 0 0; color: var(--entry-muted); font-size: .88rem; overflow-wrap: anywhere; }
 .official-entry .official-entry__note { margin: 10px 0 0; font-size: .9rem; }
@@ -39,5 +41,5 @@
   .official-entry a.official-cta { display: flex; width: 100%; padding: 12px 16px; }
 }
 @media (prefers-color-scheme: dark) {
-  .official-entry, .official-directory { --entry-bg: #2c211b; --entry-border: #74513d; --entry-ink: #ffd8b8; --entry-muted: #dfbfa9; }
+  body > main .official-entry, body > main .official-directory { --entry-bg: #2c211b; --entry-border: #74513d; --entry-ink: #ffd8b8; --entry-muted: #dfbfa9; }
 }

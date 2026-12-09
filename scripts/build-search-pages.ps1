@@ -94,7 +94,7 @@ foreach ($page in $pages) {
 <meta name="twitter:title" content="$title">
 <meta name="twitter:description" content="$description">
 <link rel="stylesheet" href="$($baseUrl.AbsolutePath)assets/reviews.css">
-<link rel="stylesheet" href="$($baseUrl.AbsolutePath)assets/official-links.css">
+<link rel="stylesheet" href="$($baseUrl.AbsolutePath)assets/official-links.css?v=20261209">
 <script type="application/ld+json">$structured</script>
 </head>
 <body>
