@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>迷雾通 Geph 的 Gemini 可用性与连接测试 开源客户端详评 · On-aroll</title>
+<meta name="description" content="迷雾通 Geph 的 Gemini 可用性与连接测试。结合开源客户端、实际出口和网络记录，列出 Gemini 网页、完整对话、AI Studio 与 API 的待测步骤。">
+<link rel="canonical" href="https://on-aroll.github.io/airport-reviews/reviews/geph/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="迷雾通 Geph 的 Gemini 可用性与连接测试 开源客户端详评">
+<meta property="og:description" content="迷雾通 Geph 的 Gemini 可用性与连接测试。结合开源客户端、实际出口和网络记录，列出 Gemini 网页、完整对话、AI Studio 与 API 的待测步骤。">
+<meta property="og:url" content="https://on-aroll.github.io/airport-reviews/reviews/geph/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="迷雾通 Geph 的 Gemini 可用性与连接测试 开源客户端详评">
+<meta name="twitter:description" content="迷雾通 Geph 的 Gemini 可用性与连接测试。结合开源客户端、实际出口和网络记录，列出 Gemini 网页、完整对话、AI Studio 与 API 的待测步骤。">
+<link rel="stylesheet" href="/airport-reviews/assets/reviews.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"迷雾通 Geph 的 Gemini 可用性与连接测试 开源客户端详评","description":"迷雾通 Geph 的 Gemini 可用性与连接测试。结合开源客户端、实际出口和网络记录，列出 Gemini 网页、完整对话、AI Studio 与 API 的待测步骤。","inLanguage":"zh-CN","dateModified":"2026-12-09","mainEntityOfPage":"https://on-aroll.github.io/airport-reviews/reviews/geph/","author":{"@type":"Person","name":"On-aroll"}}</script>
+</head>
+<body>
+<nav aria-label="站点导航"><a href="https://on-aroll.github.io/airport-reviews/">合集首页</a><a href="https://on-aroll.github.io/airport-reviews/gemini/">Gemini 通过性专题</a><a href="https://on-aroll.github.io/airport-reviews/reviews/overview/">系列总览</a><a href="https://github.com/On-aroll/airport-reviews/blob/main/airport-reviews/2026-09-%E5%AD%A6%E7%94%9F%E5%85%9A%E6%9C%BA%E5%9C%BA%E5%AF%B9%E6%AF%94/07-%E8%BF%B7%E9%9B%BE%E9%80%9A.md">GitHub 原文</a></nav>
+<main><h1 id="geph-gemini">迷雾通 Geph 的 Gemini 可用性与连接测试 开源客户端详评</h1>
+<blockquote>
+<p><strong>一句话结论</strong>：迷雾通不是机场，是一套开源的抗审查接入系统；它的价值不在&quot;节点多快&quot;，而在于两件事——<strong>授权绑定设备而不是账号</strong>（所以&quot;仅限本人&quot;是机制、不是一句空话），以及<strong>它是本系列唯一你可以自己去 GitHub 上核对代码与授权状态的对象</strong>。核对结果是：<strong>能查，但比宣传的弱</strong>，数据在后面。月付基础版 €1.1 起，是全系列门槛最低的。</p>
+</blockquote>
+<p><strong>不进打分表。</strong> 它没有订阅链接、没有节点地区清单、没有倍率、不套 Clash / Mihomo，与 <a href="https://on-aroll.github.io/airport-reviews/reviews/overview/">总览篇</a> 那 6 家不在同一个坐标系里，硬打分会造成假可比。</p>
+<h2 id="gemini">Gemini 通过性测试</h2>
+<p><strong>2026-12-09 状态为待测。</strong> 迷雾通的开源代码、安装成功或隧道连通，分别证明其对应环节。需要 Gemini 的读者还要记录实际出口，并完成网页、账号登录和两次完整对话。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>当前记录</th>
+<th>复测重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini 网页与账号对话</td>
+<td>待测</td>
+<td>连接后记录出口和地区提示，验证实际回答</td>
+</tr>
+<tr>
+<td>Google AI Studio</td>
+<td>待测</td>
+<td>入口、登录及一次模型生成分别记录</td>
+</tr>
+<tr>
+<td>Gemini API</td>
+<td>待测</td>
+<td>检查自己的开发工具使用哪种代理模式，再执行有权限的请求</td>
+</tr>
+</tbody>
+</table></div>
+<p>保留客户端版本与接入网络，遇到问题时先区分隧道连接失败和 Gemini 账号受限。<a href="https://on-aroll.github.io/airport-reviews/gemini/">Gemini 测试标准与全站对照</a></p>
+<h2 id="github-api-2026-9">一、可验证性核查：GitHub API 实查（2026 年 9 月）</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>仓库</th>
+<th>许可证</th>
+<th>Star</th>
+<th>Fork</th>
+<th>最近提交</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>geph-official/geph4-client</code></td>
+<td><strong>GPL-3.0</strong></td>
+<td>3038</td>
+<td>352</td>
+<td><strong>2025-02-13</strong></td>
+</tr>
+<tr>
+<td><code>geph-official/geph5</code></td>
+<td><strong>未声明许可证</strong></td>
+<td>468</td>
+<td>—</td>
+<td>2026-09-14</td>
+</tr>
+<tr>
+<td><code>geph-official/geph-android</code></td>
+<td>未声明许可证</td>
+<td>303</td>
+<td>—</td>
+<td>2026-09-13</td>
+</tr>
+<tr>
+<td><code>geph-official/gephgui</code></td>
+<td>未声明许可证</td>
+<td>101</td>
+<td>—</td>
+<td>2026-09-13</td>
+</tr>
+<tr>
+<td><code>geph-official/gephgui-wry</code></td>
+<td>未声明许可证</td>
+<td>55</td>
+<td>—</td>
+<td>2026-09-13</td>
+</tr>
+<tr>
+<td><code>geph-official/gephgui-ios</code></td>
+<td>未声明许可证</td>
+<td>15</td>
+<td>—</td>
+<td>2026-09-13</td>
+</tr>
+</tbody>
+</table></div>
+<p>官方仓库对项目的自述是：<em>&quot;a modular Internet censorship circumvention system designed specifically to deal with national filtering&quot;</em>——<strong>模块化审查规避系统</strong>，而不是&quot;加速器 / 机场&quot;。</p>
+<h2 id="section">二、这张表里有两个必须说清的反差</h2>
+<ol>
+<li><strong>挂着 GPL-3.0、3038 星的那个仓库，最后一次提交停在 2025 年 2 月。</strong> 也就是说，被广泛引用为&quot;迷雾通开源&quot;的那份代码，已经一年多没动了。</li>
+<li><strong>现在活跃的开发线是 <code>geph5</code>（2026-09-14 仍在提交），而它没有声明任何开源许可证</strong>；安卓端、桌面 GUI、iOS 端同样未声明许可证。</li>
+</ol>
+<p><strong>结论</strong>：说迷雾通&quot;开源可审计&quot;，在历史上（geph4 客户端，GPL-3.0）成立；<strong>在当前版本线上并不严谨</strong>——没有许可证声明意味着代码虽公开可见，但授权与再分发权利并未明确。另外，<strong>服务端（bridge 与出口）本来就不在这些仓库里</strong>，所以&quot;零日志&quot;&quot;不记录流量&quot;这类承诺，仍然只能靠它的公开文档与第三方审计，不能靠读客户端代码证明。</p>
+<p>这不是要贬低它。<strong>恰恰相反</strong>：一家愿意把仓库摆出来、让你能查出&quot;上一版是 GPL、这一版没写许可证&quot;的厂商，比那些只给你一句&quot;没有后台日志，让隐私更安全&quot;（本系列某家套餐卡原文）却什么都查不了的站，可验证程度高得多。</p>
+<h2 id="section-1">三、它和机场的实际差别</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>机场（本系列 6 家）</th>
+<th>迷雾通</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交付物</td>
+<td>订阅链接，导入 Clash / Shadowrocket</td>
+<td>自家客户端，开箱可用</td>
+</tr>
+<tr>
+<td>主要目标</td>
+<td>提速、解锁流媒体与 AI</td>
+<td><strong>在封锁下建立连接</strong></td>
+</tr>
+<tr>
+<td>出口质量</td>
+<td>由线路与 IP 类型决定（机房 / 家宽 / 原生）</td>
+<td>取决于分配到的出口，用户不可选地区</td>
+</tr>
+<tr>
+<td>换供应商成本</td>
+<td>换订阅链接</td>
+<td>换软件，且旧配置不通用</td>
+</tr>
+<tr>
+<td>可审计性</td>
+<td>几乎为零</td>
+<td>客户端代码公开（见上表）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>对学生党的实际意义</strong>：如果你所在的网络环境经常整段连不上（校园网、教育网出口），迷雾通这类抗规避系统的价值在于&quot;连得上&quot;；而如果你要的是&quot;连得上且 AI 不降智、能看 4K&quot;，那还是要看线路与 IP 类型——<strong>这两件事不是同一个问题</strong>。</p>
+<h2 id="app-2026-9">四、定价（★ 博主 App 内实见，2026 年 9 月）</h2>
+<p><strong>迷雾通是本系列唯一以外币计价的站</strong>，以下均为官方订阅价，请按当日汇率自行换算。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>档位</th>
+<th>1 个月</th>
+<th>3 个月</th>
+<th>1 年</th>
+<th>2 年</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>无限版</strong></td>
+<td>€5.00</td>
+<td>€15.00</td>
+<td>€54.75</td>
+<td>€103.42</td>
+</tr>
+<tr>
+<td><strong>基础版</strong></td>
+<td>€1.10</td>
+<td>€3.30</td>
+<td>€12.04</td>
+<td>€22.75</td>
+</tr>
+</tbody>
+</table></div>
+<p>把四档周期折算成月价，折扣曲线一目了然（仅算术换算）：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>周期</th>
+<th>无限版折合月价</th>
+<th>基础版折合月价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 个月</td>
+<td>€5.00</td>
+<td>€1.10</td>
+</tr>
+<tr>
+<td>3 个月</td>
+<td><strong>€5.00（零折扣）</strong></td>
+<td><strong>€1.10（零折扣）</strong></td>
+</tr>
+<tr>
+<td>1 年</td>
+<td>€4.56（省 8.8%）</td>
+<td>€1.00（省 8.8%）</td>
+</tr>
+<tr>
+<td>2 年</td>
+<td>€4.31（省 13.8%）</td>
+<td>€0.95（省 13.8%）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>三个可直接拿去用的结论：</strong></p>
+<ol>
+<li><strong>三个月档完全不打折</strong>——€15÷3 就是 €5、€3.3÷3 就是 €1.1。<strong>买季付等于白白锁定三个月，一分钱好处都没有。</strong> 要省只能跳过年付。</li>
+<li><strong>长付折扣很弱</strong>：年付只省 8.8%、两年 13.8%。对照本系列另一家——飞猫云是年付 8 折 / 两年 7 折 / 三年 6 折（省 20%–40%）。<strong>迷雾通几乎不诱导你囤长期，这反而符合&quot;只月付&quot;的建议</strong>：¥10 以内就能按月用基础版，没必要一次交两年。</li>
+<li><strong>基础版 €1.1 / 月是全系列最低的月付门槛</strong>（对比：赔钱 ¥1.5、吹雪云 ¥2、SakuraCat ¥3.8）。但两档的<strong>具体差异（流量、带宽、节点范围）官方页面未采集到</strong>，本系列不做猜测——买前请在 App 内订阅页确认自己那档的限制。</li>
+</ol>
+<p><strong>未采集到的项</strong>：免费版当前的具体限制、各档设备数上限、解绑规则、支付方式与是否支持退款。<strong>这几项我不写，也不拿旧稿数字凑。</strong></p>
+<h2 id="section-2">五、它最大的结构特征：绑定设备，不是绑定账号</h2>
+<p>★ 这是博主指出的、也是我认为迷雾通和所有机场最本质的一处不同：<strong>它的授权对象是&quot;设备&quot;，不是&quot;账号&quot;。</strong></p>
+<p>这件事有两面，都得说：</p>
+<p><strong>正面：它把&quot;仅限本人使用&quot;从一句条款变成了一种机制。</strong> 回看本系列其他家怎么表达同一件事——</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>站</th>
+<th>官方说法</th>
+<th>靠什么执行</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一元机场</td>
+<td>套餐卡写&quot;仅限本人使用&quot;</td>
+<td><strong>只有文字</strong>，技术上无法约束</td>
+</tr>
+<tr>
+<td>SakuraCat</td>
+<td>&quot;最多 3 个不同公网来源 IP 同时连接&quot;</td>
+<td>数公网 IP，<strong>同一 Wi-Fi 下全家设备算 1 个</strong></td>
+</tr>
+<tr>
+<td>吹雪云</td>
+<td>8 / 10 / 20 / 30 / 50 台设备</td>
+<td>数设备数，档位越高越多</td>
+</tr>
+<tr>
+<td>飞猫云</td>
+<td>&quot;不限制设备连接数量&quot;</td>
+<td>不限制</td>
+</tr>
+<tr>
+<td><strong>迷雾通</strong></td>
+<td><strong>授权绑定到设备</strong></td>
+<td><strong>结构上就限制了共享</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>对学生党的实际含义</strong>：① 借同学账号、把号发给室友，这类操作在迷雾通这里不是&quot;违反条款&quot;，而是<strong>根本做不到</strong>——这比一元的&quot;仅限本人&quot;实在得多；② 换手机、重装系统会占用新的设备位，<strong>买之前先问清楚解绑怎么算</strong>（这条我没采集到，见上一节）；③ 宿舍或课题组要共用，得按设备数买，不能靠一个账号。</p>
+<p><strong>反面：绑定设备意味着厂商能把&quot;你的设备&quot;和&quot;你的订阅&quot;稳定关联起来。</strong> 这和&quot;零日志&quot;&quot;隐私优先&quot;的宣传之间存在真实张力——<strong>它防的是共享，不是记录</strong>。开源客户端可以查它在你这一侧采集什么（见第一节那张表，geph4 确为 GPL-3.0），但<strong>服务端不开放，绑定信息怎么存、存多久、给谁看，仍然只能靠它自己的承诺与第三方审计</strong>。</p>
+<p><strong>结论</strong>：如果你要的是&quot;防共享、防止号被借走&quot;，设备绑定是优点；如果你要的是&quot;厂商无法把我这台机器和我的身份长期关联&quot;，那这条恰恰要计入成本。<strong>别把&quot;开源&quot;和&quot;匿名&quot;混为一谈，这是两件事。</strong></p>
+<h2 id="section-3">六、适合谁</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>适合</th>
+<th>不适合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>网络环境经常整段不可用、需要&quot;先连得上&quot;的人</td>
+<td>想按地区选出口（美 / 日 / 新）的人</td>
+</tr>
+<tr>
+<td>在意可审计性、希望供应商代码公开</td>
+<td>要 4K 流媒体与 AI 稳定不降智（那该看线路与 IP）</td>
+</tr>
+<tr>
+<td>不想折腾订阅与配置文件的新手</td>
+<td>需要多设备自由分配、宿舍合用（授权绑设备）</td>
+</tr>
+<tr>
+<td><strong>不想把号借出去、也不想被人借用的人</strong>（设备绑定替你执行）</td>
+<td>指望&quot;开源 = 匿名&quot;的人（服务端不开放）</td>
+</tr>
+<tr>
+<td>把它当<strong>兜底通道</strong>与机场并备</td>
+<td>把它当机场的替代品</td>
+</tr>
+</tbody>
+</table></div>
+<p>本系列的实用建议：<strong>主力机场 + 一个兜底通道</strong>。投稿、传代码、赶 deadline 时单点故障代价太高，而这两类东西恰好互为备份。</p>
+<hr />
+<p><strong>官方网址</strong>：<a href="https://geph.io">迷雾通官网</a>（本次抓取不可达，若打不开请从下方仓库页取最新入口）
+<strong>代码与发布仓库</strong>：<a href="https://github.com/geph-official">Geph 组织页</a> —— 本文第一节的许可证与提交时间即由此公开查询</p>
+<p><strong>利益相关</strong>：迷雾通没有邀请返佣机制，上面是普通官方入口，<strong>本篇无商业利益</strong>。
+<strong>体验时效</strong>：GitHub 数据为 2026 年 9 月 通过 API 实查；定价为 ★ 博主 App 内实见（2026 年 9 月），官网 <code>geph.io</code> 本次两次抓取失败、未做交叉核对；免费版限制、设备数上限、解绑规则、支付方式与退款政策<strong>均未采集到</strong>，本文不做推测。
+<strong>风险提示</strong>：请在符合所在地法律法规的前提下使用。开源与否不等于服务质量或隐私水平，二者需分开判断。</p>
+<p>系列导航：<a href="https://on-aroll.github.io/airport-reviews/reviews/overview/">总览与横向对比</a> ｜ 上一篇 <a href="https://on-aroll.github.io/airport-reviews/reviews/riolu-and-alternatives/">其余八家</a> ｜ 下一篇 <a href="https://on-aroll.github.io/airport-reviews/reviews/sufe/">苏菲家宽</a></p>
+</main>
+<footer>资料会随节点、账号和服务规则变化，测试日期及通过范围见正文。</footer>
+</body>
+</html>

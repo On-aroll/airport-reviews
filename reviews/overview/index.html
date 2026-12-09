@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学生党机场与 Gemini 通过性对比 节点选择和测试方法 · On-aroll</title>
+<meta name="description" content="学生党机场与 Gemini 通过性对比。按价格、出口、校园网和实际任务选节点，逐项查看 Gemini 网页、AI Studio 与 API 的检测状态。">
+<link rel="canonical" href="https://on-aroll.github.io/airport-reviews/reviews/overview/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="学生党机场与 Gemini 通过性对比 节点选择和测试方法">
+<meta property="og:description" content="学生党机场与 Gemini 通过性对比。按价格、出口、校园网和实际任务选节点，逐项查看 Gemini 网页、AI Studio 与 API 的检测状态。">
+<meta property="og:url" content="https://on-aroll.github.io/airport-reviews/reviews/overview/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="学生党机场与 Gemini 通过性对比 节点选择和测试方法">
+<meta name="twitter:description" content="学生党机场与 Gemini 通过性对比。按价格、出口、校园网和实际任务选节点，逐项查看 Gemini 网页、AI Studio 与 API 的检测状态。">
+<link rel="stylesheet" href="/airport-reviews/assets/reviews.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"学生党机场与 Gemini 通过性对比 节点选择和测试方法","description":"学生党机场与 Gemini 通过性对比。按价格、出口、校园网和实际任务选节点，逐项查看 Gemini 网页、AI Studio 与 API 的检测状态。","inLanguage":"zh-CN","dateModified":"2026-12-09","mainEntityOfPage":"https://on-aroll.github.io/airport-reviews/reviews/overview/","author":{"@type":"Person","name":"On-aroll"}}</script>
+</head>
+<body>
+<nav aria-label="站点导航"><a href="https://on-aroll.github.io/airport-reviews/">合集首页</a><a href="https://on-aroll.github.io/airport-reviews/gemini/">Gemini 通过性专题</a><a href="https://on-aroll.github.io/airport-reviews/reviews/overview/">系列总览</a><a href="https://github.com/On-aroll/airport-reviews/blob/main/airport-reviews/2026-09-%E5%AD%A6%E7%94%9F%E5%85%9A%E6%9C%BA%E5%9C%BA%E5%AF%B9%E6%AF%94/README.md">GitHub 原文</a></nav>
+<main><h1 id="gemini">学生党机场与 Gemini 通过性对比 节点选择和测试方法</h1>
+<blockquote>
+<p>面向预算敏感的学生用户：主力需求是 AI 工具不降智，其次查文献、拉 GitHub/npm 依赖，再看流媒体。
+<strong>一句话结论</strong>：想让 AI 不降智，就把预算留给带家宽 / ISP 出口的站；想省钱，就把低价站当下载备胎，别在上面注册重要的 AI 账号；<strong>不管选哪家，只月付。</strong></p>
+</blockquote>
+<p>这是系列的<strong>总览篇</strong>，负责横向对比、机制解释与自测方法。每家机场的完整价格表、条款与坑位，见各自的单篇。</p>
+<h2 id="section">系列导航</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>篇目</th>
+<th>综合分</th>
+<th>一句话定位与 Gemini 状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>本篇 · 总览与横向对比</td>
+<td>—</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/gemini/">Gemini 专项对照与完整测试方法</a></td>
+</tr>
+<tr>
+<td>01</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/feimaoyun/">飞猫云 Gemini 可用性</a></td>
+<td>61</td>
+<td>1 倍率 + 全 IPLC，校园网连接与 Gemini 分步测试</td>
+</tr>
+<tr>
+<td>02</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/peiqian/">赔钱机场 Gemini 复测</a></td>
+<td>59</td>
+<td>低价与节点出口并看，Gemini 当前待复测</td>
+</tr>
+<tr>
+<td>03</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/yiyuan/">一元机场 Gemini 检测</a></td>
+<td>47</td>
+<td>同名报告身份待核对，当前入口的网页与对话待测</td>
+</tr>
+<tr>
+<td>04</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/chuixueyun/">吹雪云 Gemini 检测</a></td>
+<td>58</td>
+<td>12 月样本为检测失败，先查连接与 HTTP 429</td>
+</tr>
+<tr>
+<td>05</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/sakuracat/">SakuraCat Gemini 检测</a></td>
+<td>59</td>
+<td>最新样本多数连接重置，网页与对话需复测</td>
+</tr>
+<tr>
+<td>06</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/riolu-and-alternatives/">精灵学院与七家备选 Gemini 状态</a></td>
+<td><strong>66</strong></td>
+<td>精灵学院、魔戒有网页通过样本，其他备选待测</td>
+</tr>
+<tr>
+<td>07</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/geph/">迷雾通 Geph Gemini 连接</a></td>
+<td>另册</td>
+<td>开源抗审查，Gemini 网页、对话与 API 待测</td>
+</tr>
+<tr>
+<td>08</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/sufe/">苏菲家宽 Gemini 出口</a></td>
+<td>另册</td>
+<td>按车队与 IP 验证 Gemini，当前待测</td>
+</tr>
+<tr>
+<td>09</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/ikuuu/">iKuuu VPN Gemini 可用节点</a></td>
+<td>待实测</td>
+<td>日本免费与 VIP 分别测，12 月网页样本有通过记录</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/mesl/">MESL Gemini 与 AI Studio</a></td>
+<td>待实测</td>
+<td>有网页通过及 AI Studio 入口记录，对话生成待测</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/marslink/">MarsLink Gemini 与 API</a></td>
+<td>待实测</td>
+<td>双计费与多种代理，Gemini 当前待测</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="gemini-1">Gemini 通过性专题</h3>
+<p>2026-12-09 为所有服务补充了 Gemini 网页、登录对话、AI Studio 和 API 的独立状态。公开报告里有通过节点的项目在各篇标题和专节中列明，具体日期、样本数与失败原因可直接复查。<a href="https://on-aroll.github.io/airport-reviews/gemini/">查看 18 家服务的 Gemini 对照</a></p>
+<h3 id="marslink">11 月新增 MarsLink 火星链</h3>
+<p>经常在电脑上拉 Git 仓库、查资料或下载开发依赖，可以关注 MarsLink 的时长套餐与命令行代理。偶尔连接的人则可比较不限期流量包。新篇列出六档官网价格，并说明多系统设备限制、iOS 同步和使用条款。<a href="https://on-aroll.github.io/airport-reviews/reviews/marslink/">查看 MarsLink 详评</a></p>
+<h2 id="section-1">口径与权重</h2>
+<p>价格与条款采集自各站<strong>官方店面、官方文档、FAQ</strong> 页面（2026 年 9 月），少数项来自第三方公开测评并已标注来源层级；标 ★ 的是博主自费在用、信息来自本人后台。</p>
+<p><strong>速度类结论只来自个人有限使用，未做标准化测速——所以本系列不给测速数字，只给测法</strong>（见第六节）。这一点连机场自己都同意：赔钱机场 FAQ 写着&quot;延迟仅为可用性参考，并不绝对，请不要用来作为速度及是否好用的绝对参考&quot;。</p>
+<p>权重：<strong>价格 25% / IP 纯净度 25% / 晚高峰速度 20% / 地区覆盖 10% / 稳定性与售后 15% / 客户端易用性 5%</strong>，各维 1–5 分。风险不占权重，只做两件事：<strong>一票否决</strong>（已停运或客服失联者出池——echo 即因此删掉）与<strong>分数封顶</strong>（曾进跑路名单或频繁换域名者，售后分上限 3 分）。</p>
+<h2 id="section-2">一、横向对比</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>机场</th>
+<th>起步价</th>
+<th>单 GB</th>
+<th>倍率与限速</th>
+<th>IP 与 AI 侧</th>
+<th>试用 / 退款</th>
+<th>分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/riolu-and-alternatives/">精灵学院</a></td>
+<td>¥8/月·30G</td>
+<td>¥0.125（电信实际约 ¥0.25）</td>
+<td>电信用户港 / 新 / 台 / 泰 2×，移动联通全 1×；限速 500Mb/s</td>
+<td>官方称多国 ISP 级 IP，<strong>AI 指定走新家宽节点</strong>，每 10 分钟更换被禁 IP</td>
+<td>试用 ¥999/2G ≈ 无 / 不退款</td>
+<td><strong>66</strong></td>
+</tr>
+<tr>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/feimaoyun/">飞猫云</a></td>
+<td>¥25/月·150G；学生版 ¥84/年·50G</td>
+<td>¥0.14–0.17</td>
+<td>全节点 ×1、店面写&quot;高峰时段不降速&quot;；全 IPLC 专线，官方称最高 2.5Gbps；不限设备数</td>
+<td>官方称&quot;原生 IP 线路&quot;；★ <strong>实测连不上公共网络、校园网、酒店网</strong>（官方未提）</td>
+<td>无试用 / 退款无印证</td>
+<td><strong>61</strong></td>
+</tr>
+<tr>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/peiqian/">赔钱机场</a></td>
+<td>¥1.5/月·100G</td>
+<td>¥0.002–0.015</td>
+<td>每档挂划线原价；店面写&quot;包含 0.1× 低扣费下载节点&quot;&quot;不限制下载速度&quot;；每日限总量 10%</td>
+<td>甲骨文 / AWS 月抛机器，社区多次称 IP 易触发风控</td>
+<td>无试用 / 不支持任何退款</td>
+<td><strong>59</strong></td>
+</tr>
+<tr>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/sakuracat/">SakuraCat</a></td>
+<td>¥3.8/月·10G</td>
+<td>¥0.06（极量 480G）</td>
+<td>凌晨 3–9 点流量按 0.5× 扣（<strong>只减流量、不减网速</strong>）；特殊倍率节点不参与；按档限速不给 Mbps</td>
+<td>官方：基础系列即含直连 / 中转 / IEPL 及<strong>部分家宽或原生节点</strong>；进阶 26 地区最广</td>
+<td>不试用 / 不支持原路退款</td>
+<td><strong>59</strong></td>
+</tr>
+<tr>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/chuixueyun/">吹雪云</a></td>
+<td>¥2/月·128G；雪域 10240G ¥30/月（50 台）</td>
+<td>¥0.003–0.016</td>
+<td>套餐卡原文&quot;无高倍率陷阱，买多少就多少&quot;；限速值未公开；<strong>UDP 走 UoT 再封装非原生</strong></td>
+<td>实测出口 ASN 全为 Amazon / Cloudflare 机房、无家宽；HK 节点 AI 全线失败；官方卡原文即写&quot;请以实测为准&quot;</td>
+<td>送 7 日 128G / 不退款</td>
+<td><strong>58</strong></td>
+</tr>
+<tr>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/yiyuan/">一元机场</a></td>
+<td>¥7/月·2048G；¥12/年·100G</td>
+<td>¥0.0034（月付档）</td>
+<td>★ 面板实见：100G 年付 ¥12（<strong>峰值仅 100Mbps</strong>）、1024G 季付 ¥15（5Gbps）、2048G 月付 ¥7（10Gbps）；均标&quot;仅限本人使用&quot;</td>
+<td>官方自述&quot;全球知名公有云月抛&quot;；社区多次提及触发机器人验证</td>
+<td>新人送流量 / 无退款</td>
+<td><strong>47</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>两个横向发现</strong>：① <strong>荷兰节点六家无一确认有</strong>——SakuraCat 给了完整 26 地区清单（欧洲只有英法德意挪乌克兰土耳其），里面确实没有荷兰；② <strong>美国住宅 IP：6 家机场全部给不出</strong>，只有 SakuraCat 与精灵学院出现&quot;家宽 / 原生&quot;字样且均未经核验。<strong>这一格最终由第 08 篇的苏菲家宽补上</strong>——但请注意它卖的是&quot;最多 20 人共用一个住宅 IP&quot;的拼车，与&quot;独享原生 IP&quot;是两个价格档（对照：飞猫云定制套餐 ¥550/月·500G 写明独享，即 ¥1.1/GB）。</p>
+<h2 id="section-3">二、什么人选什么</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>你的情况</th>
+<th>首选</th>
+<th>备选</th>
+<th>明确别选</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 是刚需、账号不能出事</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/riolu-and-alternatives/">精灵学院</a>（但只月付）</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/feimaoyun/">飞猫云</a></td>
+<td>一元、吹雪（机房出口，风控面大）</td>
+</tr>
+<tr>
+<td>月预算 ≤10 元</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/peiqian/">赔钱机场</a> ¥1.5/100G</td>
+<td>吹雪云 ¥4/512G、一元 ¥7/月·2048G</td>
+<td>一元年付 ¥12/100G（<strong>峰值只给 100Mbps</strong>）</td>
+</tr>
+<tr>
+<td>宿舍 / 课题组多人合用</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/chuixueyun/">吹雪云</a> 雪域 ¥30/月·<strong>50 台</strong></td>
+<td>赔钱 ¥5.99/1000G·20 台</td>
+<td>SakuraCat（仅 3 个公网 IP，禁公开共享）</td>
+</tr>
+<tr>
+<td>大流量下文献、拉数据集</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/peiqian/">赔钱机场</a> 0.1× / 0.01× 下载节点</td>
+<td>一元 ¥7/月·2048G</td>
+<td>—</td>
+</tr>
+<tr>
+<td>YouTube 4K / Netflix</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/feimaoyun/">飞猫云</a>（1× 真实倍率）</td>
+<td>SakuraCat（26 地区最全）</td>
+<td>一元（晚高峰口碑最差）</td>
+</tr>
+<tr>
+<td>打游戏 / Discord 语音 / 要 SSH 出网</td>
+<td>赔钱（Hysteria2）、精灵（AnyTLS）</td>
+<td>—</td>
+<td><strong>吹雪云</strong>（官方文档自认 UoT + 屏蔽 22 等端口）</td>
+</tr>
+<tr>
+<td><strong>人在校园网 / 常用公共与酒店网络</strong></td>
+<td>赔钱、精灵，均需自测</td>
+<td>见第六节第 5 步</td>
+<td><strong>飞猫云——实测连不上，官方页面只字未提</strong></td>
+</tr>
+<tr>
+<td>第一次用机场、怕折腾</td>
+<td>Runway（送 1 天可白嫖验证）</td>
+<td>魔戒</td>
+<td>一元、赔钱（协议与配置有门槛）</td>
+</tr>
+<tr>
+<td><strong>需要真住宅 IP</strong>（TikTok、跨境电商、AI 账号被风控且已排除线路原因）</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/sufe/">苏菲家宽</a> 拼车 ¥20 起</td>
+<td>飞猫云定制档（独享，¥550/月）</td>
+<td>把 6 家机场当住宅 IP 用（全是机房 / 未核验）</td>
+</tr>
+<tr>
+<td>要一个&quot;封锁时还能连上&quot;的兜底通道</td>
+<td><a href="https://on-aroll.github.io/airport-reviews/reviews/geph/">迷雾通</a>（与机场并备，不互替）</td>
+<td>—</td>
+<td>用它替代机场（不可选地区、无 4K 保障）</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">三、为什么便宜必然降智（机制）</h2>
+<p><strong>晚高峰为什么堵。</strong> 国际出口 20:00–23:00 拥塞是物理事实，正价机场靠 IEPL / 中转专线绕开这一段，而<strong>一条专线的月租就超过低价站全年营收</strong>。一元机场官方那句「采用全球知名公有云月抛作为主力节点，成本远远低于大多数机场……放心不会跑路，如果担心可以月付」已经把账算给你看了：它买的不是带宽，是云厂商的按量额度，<strong>没有&quot;优化&quot;可言，只能等高峰过去</strong>。所以社区说一元&quot;最好的时候是早上 6 点到下午 3 点&quot;，这不是运气，是成本结构。<strong>这一点连机场自己都承认</strong>：SakuraCat 文档给出三类线路的官方体验排序 <strong>IEPL 专线 &gt; 中转 &gt; 直连</strong>，并写明直连&quot;晚高峰可能出现延迟、抖动或速度下降&quot;、中转&quot;晚高峰通常比直连更稳定&quot;。问题从来不在节点在哪个国家，在于你有没有钱买绕开拥塞那一段的线路。</p>
+<p><strong>带宽成本怎么转嫁给你。</strong> 三种写法都在本表：① <strong>倍率换算</strong>——精灵学院电信用户亚洲节点 2×，同一份带宽多收一倍；② <strong>时段引导</strong>——SakuraCat 凌晨流量减半（官方注明只是流量扣除比例，不减网速、不改套餐价），把你挪到空闲时段，省的是它的钱；③ <strong>配额封顶</strong>——赔钱每天只放总量 10%。<strong>看价格必须换算成&quot;我的运营商 × 我常用地区 × 单 GB 实付&quot;，标价是营销位；所谓&quot;无限流量&quot;，凡是没给你具体 Mbps 或具体日配额的，都是无限扣你的钱。</strong></p>
+<p><strong>超低价为什么对应脏 IP。</strong> 平台不看你是谁，看 IP 属于哪个 ASN。AWS、GCP、Oracle、Cloudflare 这些段被大规模滥用过，于是要么整段限流、要么强制验证。吹雪云是最干净的证据：22 个出口全是 Amazon 与 Cloudflare、无一家宽，同时它也是最便宜的站之一——<strong>这两件事不是巧合，是同一件事</strong>。同一个 IP 段上万人共用，平台看到的就是你在一遍遍换地区，降智与强制验证由此而来。<strong>便宜站的 AI 可用性是临时状态，不是产品承诺。</strong> 反过来，&quot;干净 IP 值多少钱&quot;，飞猫云的店面自己标了价：普通宇宙版 ¥150/月·1TB 约 <strong>¥0.15/GB</strong>，而 ¥550/月·500G 的定制套餐（写明&quot;独享原生 IP&quot;&quot;每人独立宽带&quot;）是 <strong>¥1.1/GB——贵 7 倍</strong>。这七倍就是&quot;不跟别人共用出口&quot;的市场价。而 <a href="https://on-aroll.github.io/airport-reviews/reviews/sufe/">苏菲家宽</a> 补上了中间那一档：真住宅 IP，但<strong>每车最多 20 人共用</strong>，¥20/月·250G 约 ¥0.08/GB——<strong>比机房贵、比独享便宜 14–18 倍</strong>。把三家摆在一起，&quot;干净 IP&quot;的价格阶梯就很清楚了：<strong>万人共用的机房出口 ¥0.002–0.003/GB → 20 人拼车的真住宅 IP ¥0.06–0.08/GB → 独享原生 IP ¥1.1/GB</strong>。你付出的价差，买的就是&quot;这条线上还有几个人&quot;。</p>
+<h2 id="section-5">四、避坑清单</h2>
+<ul>
+<li><strong>只卖年付 / 最低价档必须长买</strong>：飞猫云最低价 ¥84 是年付且须一次结清；SakuraCat 无试用又无原路退款。</li>
+<li><strong>划线价与&quot;重置 ≠ 续费&quot;</strong>：赔钱机场每档都挂划线原价（¥9→¥5.99、¥49→¥12.99），&quot;限时特惠&quot;是常态，<strong>折扣感是设计出来的</strong>；其 FAQ 另有一条容易吃亏的规则——<strong>重置包要已用流量超 80% 才能买、只清空当期已用不延长周期，续费只延长周期不清流量</strong>。</li>
+<li><strong>无公开状态页</strong>：★ 面板实见一元机场左侧导航有&quot;节点状态&quot;，但要登录才可见；公开可读的只有赔钱机场 <code>status.pqjc.site</code>（且被 Cloudflare 挡住），其余全靠 TG 频道。&quot;99.9% 可用性&quot;这类自述数字没有第三方口径可核。</li>
+<li><strong>换域名与仿冒站（最高危）</strong>：一元系入口后缀特别多（<code>.com</code> / <code>.asia</code> / <code>.top</code> / <code>.ink</code> / <code>.xyz</code> / <code>.vip</code>，以及数字开头的 <code>1元机场.com</code>），本文所用入口的面板三档与第三方记录的官方套餐完全一致，应属同一运营方的多入口之一；但 <code>一元机场.cc</code> 已落入广告变现网络，<code>p6p.net</code> 那个&quot;官网入口发布页&quot;17 个按钮全跳别家并带对方邀请码。SakuraCat 官方 2026-06-05 的入口清单里 c1/c2 已被 c3/c4 替换，<strong><code>sakuracat.org</code> 是官方点名警告的盗版站</strong>（下载链跳去别家产品、把 ¥ 写成 $、承诺官方否认的试用与退款）；精灵学院 2026-08-01 刚换过域、另有 <code>ejen.org</code> 自挂&quot;官方网站&quot;。<strong>下单前以官方 TG 公告频道列出的域为准，不要认搜索引擎第一条。</strong></li>
+<li><strong>节点数注水</strong>：赔钱约 100 个 vs 另一来源 62 个；飞猫云 69 vs 88；精灵学院从 42 精简到 15 又回到 25。<strong>节点标签数 ≠ 独立出口 IP 数。</strong></li>
+<li><strong>协议与端口限制（学生最容易踩）</strong>：便宜站靠砍 UDP 和非常规端口省成本。吹雪云官方文档自认 UDP 走 UoT 封装、默认屏蔽纯 IP 与 22/25/53 等端口；赔钱机场&quot;购前须知&quot;也明写&quot;有限制非 443 端口&quot;。<strong>打游戏、Discord 语音、SSH 隧道、直连数据集镜像之前，先翻它的文档页。</strong></li>
+<li><strong>白嫖试用后强推年付</strong>：试用（吹雪云 7 日、Runway 1 天）是拿来验证线路的，验证完先月付。</li>
+<li><strong>行业背景</strong>：跑路名单仓库 2026-04 记「上游拔线仍在继续，中转机场已无更多线路可用」，并写下「<strong>购买任何机场，务必仅月付</strong>」；08 月记「7–8 月情况大幅缓解」。这不是某家的问题，是整轮的。</li>
+</ul>
+<h2 id="section-6">五、一个数据观：第三方测评为什么不可信</h2>
+<p>本系列在采集时踩到的坑，值得单独写出来：</p>
+<ul>
+<li><strong>几乎所有&quot;机场测评站&quot;都自带邀请返佣声明</strong>，它们的&quot;测速数据&quot;不是独立实测，是竞争者的广告位。价格可以引（是公开事实），&quot;好用 / 稳定&quot;的结论不能引。</li>
+<li><strong>同一站不同来源能给出四套互斥价格表</strong>（飞猫云），流量档位在 50 / 80 / 100 / 150 / 200 / 300 / 350 / 500 / 600 / 1000GB 之间漂移。</li>
+<li><strong>一家测评站的两篇文章互相推翻自己</strong>：一篇写&quot;我们晚上 22:00 用联通 1000M 宽带批量测速、未观察到丢包&quot;，另一篇同作者同日期却列&quot;测试日期未记录、网络未记录、原始日志未取得&quot;，并把全部测速降级为&quot;仅服务商资料&quot;。</li>
+<li><strong>速度数据根本不可迁移</strong>：别人在张家口电信 1Gbps 入口测的数，放进你的文章就是造假。</li>
+<li><strong>蹭牌与冒名是常态</strong>：<code>sakuracat.org</code>、<code>ejen.org</code>、<code>p6p.net</code>、<code>peiqianjic.club</code>（把赔钱机场写成 2020 年创立的 IPLC 专线老牌机场）——<strong>四个&quot;官网&quot;里没有一个是那家</strong>。</li>
+</ul>
+<p>所以本系列的做法是：<strong>能拿到官方店面 / 文档 / 面板实见的，标&quot;官方实见&quot;；只有第三方说的，标来源与&quot;返佣站&quot;；只有我自己测的，标 ★ 并写明不可复核。</strong> 拿不到的，宁可留白。</p>
+<h2 id="section-7">六、30 分钟自己验一个站（不用买年付）</h2>
+<ol>
+<li><strong>先数独立 IP，不是数标签</strong>：买月付最低档导入 Mihomo，逐节点访问 <code>ip.sb</code> 抄下出口 IP 去重。20 个标签对应 3 个 IP 就是注水。</li>
+<li><strong>查 IP 类型</strong>：拿这些 IP 去 <code>ipinfo.io</code> 与 scam-analytics 看两个字段——<strong>ASN 是否 AWS / GCP / Oracle / Cloudflare</strong>（是 → 大概率整段打标）、<strong>Connection type 是 Hosting 还是 ISP / 固宽</strong>（住宅出口通常显示为具体宽带商）。若某站自称家宽，<strong>用它自己指定的工具验才算同口径</strong>：苏菲家宽条款写明 IP 质量&quot;以 <strong>ipdata.co</strong> 和 <strong>IPcheck 脚本</strong>检测为主，部分参考 <strong>ping0.cc</strong>&quot;，并声明对其他第三方工具的结果不负责。</li>
+<li><strong>AI 侧自查</strong>：打开 <code>chatgpt.com/cdn-cgi/trace</code> 看 <code>loc=</code> 是否等于你选的落地地区（不等于说明 IP 在乱跳）；让模型报当前日期看有无降级；<strong>一旦出现手机号验证或 <code>unsupported_country</code>，立刻停手，重要账号不要挂在这条线上。</strong></li>
+<li><strong>必须在 20:00–23:00 做</strong>：同一 prompt 连测三次首 token，看抖动而不只看均值；用 fast.com 记 YouTube 实际码率而非 Speedtest 峰值。<strong>白天数据没有参考价值</strong>，本表所有速度分只按晚高峰打。</li>
+<li><strong>校园网与家用各测一次</strong>：走 Hysteria2 的线路在校园网最常见的死法就是完全连不上。</li>
+<li><strong>测 UDP 与端口</strong>：<code>ssh -p 22</code> 连任意公网主机、开一次 Discord 语音、直接访问一个纯 IP 站点。这三项被屏蔽是便宜站的常规操作（本表里吹雪云三项全中），<strong>而机场未必把这类限制写在显眼处</strong>。</li>
+</ol>
+<h2 id="section-8">七、另册：两个不进打分表的</h2>
+<p>有两家的产品形态与机场不同，<strong>硬套那套权重会造出假可比</strong>，所以单独成篇、只给定位：</p>
+<ul>
+<li><strong><a href="https://on-aroll.github.io/airport-reviews/reviews/geph/">迷雾通（Geph）</a></strong> —— 开源抗审查系统，不是机场。两个独特点：<strong>授权绑定设备而非账号</strong>（&quot;仅限本人&quot;在这里是机制，不像某些站只写在套餐卡上），以及<strong>全系列只有它能被读者自己到 GitHub 上查证</strong>——本篇用 API 实查了许可证与提交时间，结果是&quot;客户端历史代码确为 GPL-3.0，但当前活跃线 <code>geph5</code> 未声明许可证、服务端本就不开源&quot;，<strong>能查，但比宣传的弱</strong>。月付基础版 €1.1 起（全系列最低门槛），但<strong>三个月档零折扣</strong>、年付只省 8.8%，所以按月买即可。适合当<strong>兜底通道</strong>与机场并备，不适合替代机场（不可选出口地区、无流媒体保障）。</li>
+<li><strong><a href="https://on-aroll.github.io/airport-reviews/reviews/sufe/">苏菲家宽</a></strong> —— 住宅 IP 代理，按&quot;车&quot;卖。23 个套餐里<strong>只有 4 档&quot;上网套餐&quot;是学生党该看的</strong>（¥3 起，普通机场线路），其余 18 档是<strong>最多 20 人共用一个真住宅 IP</strong> 的拼车，为 TikTok 直播与跨境电商设计，延迟高且降不下来（流量要先反代到某户人家的住宅宽带）。它的条款里有一句全系列最诚实的话：<strong>AI 降智&quot;与浏览器指纹、账号是否共享关系极大，本站对此无法做出任何保证&quot;</strong>。</li>
+</ul>
+<p><strong>一句话分别</strong>：连不上找迷雾通，被风控找苏菲，日常用还是那 6 家机场。</p>
+<hr />
+<p><strong>利益相关</strong>：本系列各篇的&quot;官方网址&quot;均为带博主标识的注册链接，读者通过它注册可让本站获得返佣，被推荐的站未必是最好的站，建议自行比价。
+<strong>体验时效</strong>：价格为 2026 年 9 月 从官方店面、文档与本人面板采集，速度部分为个人使用感受而非标准化测速；机场的价格、倍率、节点与域名随时变动，下单前请以官网当前页面为准。
+<strong>风险提示</strong>：请在符合所在地法律法规的前提下使用。低价直连型机场的稳定性与 IP 质量不保证长期维持，请勿囤积长期套餐；学校邮箱、学术账号与 AI 订阅账号建议不要挂在共享机房出口线路上。</p>
+</main>
+<footer>资料会随节点、账号和服务规则变化，测试日期及通过范围见正文。</footer>
+</body>
+</html>

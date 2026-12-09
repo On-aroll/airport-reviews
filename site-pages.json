@@ -1,0 +1,16 @@
+[
+  {"source":"README.md","path":"","description":"Gemini 机场评测与通过性测试合集。对照 18 家服务的 Gemini 网页、账号对话、Google AI Studio 和 API 状态，包含 iKuuu、MESL、精灵学院和魔戒的公开节点记录。","modified":"2026-12-09"},
+  {"source":"gemini.md","path":"gemini/","description":"哪些机场有 Gemini 可用节点？查看 18 家服务的网页探测、登录对话、AI Studio 和 Gemini API 测试状态，附原始报告、失败原因和复测标准。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/README.md","path":"reviews/overview/","description":"学生党机场与 Gemini 通过性对比。按价格、出口、校园网和实际任务选节点，逐项查看 Gemini 网页、AI Studio 与 API 的检测状态。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/01-飞猫云.md","path":"reviews/feimaoyun/","description":"飞猫云 Gemini 可用性与校园网连接测试。比较专线套餐、设备与出口，说明 Gemini 网页、登录对话、AI Studio 和 API 的待测项目。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/02-赔钱机场.md","path":"reviews/peiqian/","description":"赔钱机场 Gemini 支持情况与复测方法。历史可用体验和后续受限反馈并存，按节点、出口和账号重新测试网页、对话、AI Studio 与 API。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/03-一元机场.md","path":"reviews/yiyuan/","description":"一元机场 Gemini 通过性测试。当前注册链接的网页、对话和 API 待测，同名公开报告需先核对服务身份，再比较地区提示与连接错误。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/04-吹雪云.md","path":"reviews/chuixueyun/","description":"吹雪云 Gemini 检测与失败排查。12 月公开样本为网络失败、超时与 HTTP 429，附原始节点报告和网页、AI Studio、API 的复测步骤。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/05-SakuraCat.md","path":"reviews/sakuracat/","description":"SakuraCat Gemini 可用性检测。最新样本多数连接中断，网页通过性需复测，结合地区、套餐和设备规则检查 Gemini 对话、AI Studio 与 API。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/06-其余八家.md","path":"reviews/riolu-and-alternatives/","description":"精灵学院和魔戒 Gemini 可用节点检测，另列红杏云、云图、Runway、可乐云、星岛梦、网际快车的待测状态，比较 AI Studio 入口与实际生成。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/07-迷雾通.md","path":"reviews/geph/","description":"迷雾通 Geph 的 Gemini 可用性与连接测试。结合开源客户端、实际出口和网络记录，列出 Gemini 网页、完整对话、AI Studio 与 API 的待测步骤。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/08-苏菲家宽.md","path":"reviews/sufe/","description":"苏菲家宽 Gemini 测试与出口选择。按车队、实际 IP 和共享条件检查 Gemini 网页、登录对话、AI Studio 与 API，附家宽拼车套餐说明。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/09-iKuuu-VPN.md","path":"reviews/ikuuu/","description":"iKuuu VPN Gemini 可用节点与通过性测试。12 月 8 日样本中有日本、新加坡、美国等网页通过记录，附免费与 VIP 套餐、失败原因和账号复测方法。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/10-MESL.md","path":"reviews/mesl/","description":"MESL Gemini 可用节点与 Google AI Studio 测试。列出网页通过节点、入口记录及实际对话和 Gemini API 的待测状态，比较套餐、出口和多端接入。","modified":"2026-12-09"},
+  {"source":"airport-reviews/2026-09-学生党机场对比/11-MarsLink.md","path":"reviews/marslink/","description":"MarsLink 火星链 Gemini 可用性与 API 接入测试。比较时长套餐和流量包，检查浏览器、终端与虚拟网卡代理，Gemini 完整使用结果待测。","modified":"2026-12-09"}
+]

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吹雪云 Gemini 检测与连接失败排查 低价套餐详评 · On-aroll</title>
+<meta name="description" content="吹雪云 Gemini 检测与失败排查。12 月公开样本为网络失败、超时与 HTTP 429，附原始节点报告和网页、AI Studio、API 的复测步骤。">
+<link rel="canonical" href="https://on-aroll.github.io/airport-reviews/reviews/chuixueyun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="吹雪云 Gemini 检测与连接失败排查 低价套餐详评">
+<meta property="og:description" content="吹雪云 Gemini 检测与失败排查。12 月公开样本为网络失败、超时与 HTTP 429，附原始节点报告和网页、AI Studio、API 的复测步骤。">
+<meta property="og:url" content="https://on-aroll.github.io/airport-reviews/reviews/chuixueyun/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="吹雪云 Gemini 检测与连接失败排查 低价套餐详评">
+<meta name="twitter:description" content="吹雪云 Gemini 检测与失败排查。12 月公开样本为网络失败、超时与 HTTP 429，附原始节点报告和网页、AI Studio、API 的复测步骤。">
+<link rel="stylesheet" href="/airport-reviews/assets/reviews.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"吹雪云 Gemini 检测与连接失败排查 低价套餐详评","description":"吹雪云 Gemini 检测与失败排查。12 月公开样本为网络失败、超时与 HTTP 429，附原始节点报告和网页、AI Studio、API 的复测步骤。","inLanguage":"zh-CN","dateModified":"2026-12-09","mainEntityOfPage":"https://on-aroll.github.io/airport-reviews/reviews/chuixueyun/","author":{"@type":"Person","name":"On-aroll"}}</script>
+</head>
+<body>
+<nav aria-label="站点导航"><a href="https://on-aroll.github.io/airport-reviews/">合集首页</a><a href="https://on-aroll.github.io/airport-reviews/gemini/">Gemini 通过性专题</a><a href="https://on-aroll.github.io/airport-reviews/reviews/overview/">系列总览</a><a href="https://github.com/On-aroll/airport-reviews/blob/main/airport-reviews/2026-09-%E5%AD%A6%E7%94%9F%E5%85%9A%E6%9C%BA%E5%9C%BA%E5%AF%B9%E6%AF%94/04-%E5%90%B9%E9%9B%AA%E4%BA%91.md">GitHub 原文</a></nav>
+<main><h1 id="gemini">吹雪云 Gemini 检测与连接失败排查 低价套餐详评</h1>
+<blockquote>
+<p><strong>一句话结论</strong>：吹雪云把&quot;便宜&quot;和&quot;诚实&quot;同时做到了——套餐卡直接写&quot;无高倍率陷阱，买多少就多少&quot;，也直接写&quot;流媒体 AI 解锁，请以实测为准&quot;。<strong>但它的官方文档同时承认 UDP 不是原生、还屏蔽一堆端口，游戏党和要 SSH 出网的人请先划走。</strong></p>
+</blockquote>
+<p><strong>综合分 58 / 100</strong>（价格 5 · 纯净度 2 · 晚高峰速度 2 · 覆盖 3 · 稳定性售后 2 · 易用性 3）。口径见 <a href="https://on-aroll.github.io/airport-reviews/reviews/overview/">系列总览</a>。</p>
+<h2 id="gemini-1">Gemini 通过性测试</h2>
+<p><strong>2026-12-03 06:44 的公开探测中，12 个在线样本的 Gemini 项全部检测失败。</strong> 原因分别为 9 个网络连接失败、2 个请求超时、1 个 HTTP 429。该报告没有取得可用节点记录，地区是否受限需要复测。<a href="https://cejichang.com/r/7a770f97-997b-4543-a0d1-6bf24817b480">原始节点报告</a></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>当前记录</th>
+<th>复测重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini 网页</td>
+<td>12 个样本均为检测失败</td>
+<td>分别保留连接错误、超时和 HTTP 429，稍后复查</td>
+</tr>
+<tr>
+<td>登录与完整对话</td>
+<td>待测</td>
+<td>在网页可加载的节点上验证账号与响应</td>
+</tr>
+<tr>
+<td>AI Studio 与 Gemini API</td>
+<td>该次未检测，待补</td>
+<td>各自检查入口、登录生成及开发调用</td>
+</tr>
+</tbody>
+</table></div>
+<p>原有 OpenAI、Claude 或视频解锁记录所测的服务不同。Gemini 需要按当前出口重新确认，尤其要复查 DNS 分流和目标应用是否确实走代理。<a href="https://on-aroll.github.io/airport-reviews/gemini/">Gemini 测试标准与全站对照</a></p>
+<h2 id="section">一、官方店面实见：五档周期 + 五档一次性</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>周期套餐</th>
+<th>月付</th>
+<th>月流量</th>
+<th>设备</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>雪花</td>
+<td><strong>¥2.00</strong></td>
+<td>128 GB</td>
+<td>8 台</td>
+</tr>
+<tr>
+<td>雪堆</td>
+<td>¥4.00</td>
+<td>512 GB</td>
+<td>10 台</td>
+</tr>
+<tr>
+<td>雪山</td>
+<td>¥6.00</td>
+<td>1024 GB</td>
+<td>20 台</td>
+</tr>
+<tr>
+<td>雪岭</td>
+<td>¥20.00</td>
+<td>5120 GB</td>
+<td>30 台</td>
+</tr>
+<tr>
+<td><strong>雪域（团体套餐）</strong></td>
+<td>¥30.00</td>
+<td><strong>10240 GB</strong></td>
+<td><strong>50 台</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>一次性包：¥18.8/888G、¥88/4888G、¥138/8888G、¥238/18888G、¥488/48888G。
+<strong>每 GB 约 ¥0.003（雪域月付）～¥0.021（888G 一次性）</strong>。</p>
+<p>五档周期套餐都支持月 / 季 / 半年 / 一年 / 两年 / 三年付、不支持一次性；一次性包反之。<strong>但店面默认只显示月付金额</strong>——第三方给的&quot;月 2 / 季 6 / 半年 12 / 年 24&quot;看着是整齐的 ×3/×6/×12，<strong>两年与三年付金额没有任何公开来源</strong>，别信&quot;年付省 40%&quot;这类话。</p>
+<p>套餐卡逐条原文，值得单独看：</p>
+<blockquote>
+<p>&quot;无高倍率陷阱，买多少就多少&quot; · &quot;每月 512G 流量，按购买日重置&quot; · &quot;没有后台日志，让隐私更安全&quot; · &quot;<strong>流媒体 AI 解锁，请以实测为准</strong>&quot; · &quot;特殊类型商品，恕不支持退款&quot; · &quot;最多可支持 10 台设备同时在线&quot;</p>
+</blockquote>
+<p><strong>&quot;请以实测为准&quot;是机场自己写的</strong>——这句话比任何测评站的&quot;解锁完美&quot;都可信。</p>
+<h2 id="section-1">二、最该记住的两条限制（来自它自己的文档，更新于 2026-09-19）</h2>
+<ol>
+<li><strong>UDP 采用 UoT（UDP over TCP）再封装，不是标准原生 UDP。</strong> 官方文档逐条列了后果：<em>&quot;可以更新游戏，但无法进入游戏&quot;&quot;可以进入游戏，但无法进入房间&quot;&quot;手机端 Discord 可以用，电脑端无法通话&quot;</em>，并说明这属&quot;传输方式不兼容的正常现象，并不一定代表节点失效&quot;。<strong>官方给的解决建议是：更换支持标准 UDP 的机场，一般协议为 SS 或 AnyTLS。</strong></li>
+<li><strong>默认屏蔽纯 IP 地址与带端口访问</strong>，并屏蔽 21 / 22 / 23 / 25 / 53 / 110 / 135–139 等高危端口。要访问纯 IP 站点，得先给它加个域名。</li>
+</ol>
+<p><strong>翻译成人话</strong>：打竞技游戏、用 Discord 语音开黑、<code>ssh -p 22</code> 连学校服务器、跑自建服务的人，<strong>这两条比任何测速数字都重要，直接排除这家</strong>。</p>
+<h2 id="section-2">三、纯净度：它为什么能这么便宜</h2>
+<p>第三方实测 22 个出口全是 VLESS，<strong>入口与出口 ASN 清一色 Amazon（AS16509 / AS14618）与 Cloudflare（AS13335）</strong>，即云机房 IP，<strong>无一家宽</strong>。这解释了它的定价，也解释了它的解锁表现：同一批实测里 OpenAI 与 Claude 在日 / 新 / 台 / 韩 / 美 / 英 / 德解锁，<strong>香港 4 条全部失败</strong>，HBO Max 全失败。</p>
+<p>解锁机制官方也说了：走 <strong>DNS 解锁</strong>，承认&quot;可能存在掉解锁或者只解锁自制剧的情况&quot;；支持对象列 Netflix、Disney+、YouTube、哔哩哔哩、<strong>OpenAI（不包含 Codex）</strong>、TikTok，其他平台不承诺覆盖；<strong>机顶盒、电视机、游戏机、ATV 不解锁</strong>。</p>
+<p><strong>云机房出口 + 便宜，这两件事不是巧合，是同一件事。</strong></p>
+<h2 id="section-3">四、其余风险</h2>
+<ul>
+<li><strong>开业时间 2026.6，只有 3 个月大。</strong> 第三方榜单给它性价比 100、稳定 80、速度 60、延迟 60，AI 综合 75 分、排名 18、测试 7 次——样本时间短，分数别当结论看。</li>
+<li><strong>无状态页</strong>，公告走 TG 频道 @chuixueyun；<strong>不退款</strong>；<strong>无自研客户端</strong>，只用第三方。</li>
+<li>用户提醒：<strong>&quot;购买前确认自己有没有 IPv6 环境&quot;&quot;电信用户请选标注电信的节点&quot;</strong>。</li>
+<li>试用口径冲突：一处说注册送 7 日 128G，另一处说送 1 天。</li>
+<li>有测评记录 2026-09 曾&quot;因波动导致体验下降，影响了很多直连机场，吹雪目前已恢复正常&quot;。</li>
+</ul>
+<h2 id="section-4">五、适合谁</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>适合</th>
+<th>不适合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>宿舍 / 课题组多人合用</strong>：雪域 ¥30/月·10240G·50 台，5 人分摊 ¥6/人</td>
+<td>打竞技游戏、用 Discord 语音（UoT 不兼容）</td>
+</tr>
+<tr>
+<td>月预算 ≤5 元、只要网页 + 文献 + 拉依赖</td>
+<td>要 SSH 隧道、自建服务（22 等端口被屏蔽）</td>
+</tr>
+<tr>
+<td>想要&quot;倍率不坑人&quot;的明码流量</td>
+<td>需要退款保障、要状态页的人</td>
+</tr>
+<tr>
+<td>能接受&quot;解锁看运气&quot;、愿意自己测</td>
+<td>对 AI 降智零容忍（HK 节点实测全失败）</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-5">六、买前先测这三样</h2>
+<ol>
+<li><strong>注册送的那几天就是给你测的</strong>：先确认自己有没有 IPv6 环境，电信用户挑标注电信的节点。</li>
+<li><strong>测 UDP 与端口</strong>：<code>ssh -p 22</code> 连任意公网主机、开一次 Discord 语音、直接访问一个纯 IP 站点——<strong>这家三项全中</strong>。</li>
+<li><strong>20:00–23:00 测码率</strong>，别用白天数据下结论。</li>
+</ol>
+<hr />
+<p><strong>官方网址</strong>：<a href="https://xn--9kqs1lo79d.com/#/register?code=jG8DfxcU">吹雪云官网</a></p>
+<p><strong>利益相关</strong>：上述为带博主标识的注册链接，通过它注册本站可获返佣；被推荐不代表最好，建议自行比价。
+<strong>体验时效</strong>：价格与设备数来自 2026 年 9 月 官方店面页面，限制条款来自其官方文档（更新于 2026-09-19），解锁与 ASN 数据来自第三方实测；机场政策随时变动，下单前以官网为准。
+<strong>风险提示</strong>：请在符合所在地法律法规的前提下使用。该站开业时间尚短，稳定性与 IP 质量不保证长期维持，请勿囤积长期套餐。</p>
+<p>系列导航：<a href="https://on-aroll.github.io/airport-reviews/reviews/overview/">总览与横向对比</a> ｜ 上一篇 <a href="https://on-aroll.github.io/airport-reviews/reviews/yiyuan/">一元机场</a> ｜ 下一篇 <a href="https://on-aroll.github.io/airport-reviews/reviews/sakuracat/">SakuraCat</a></p>
+</main>
+<footer>资料会随节点、账号和服务规则变化，测试日期及通过范围见正文。</footer>
+</body>
+</html>
