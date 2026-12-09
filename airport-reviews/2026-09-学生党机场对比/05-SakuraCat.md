@@ -1,5 +1,11 @@
 # SakuraCat Gemini 可用性检测与失败排查 节点和套餐详评
 
+<div class="official-entry">
+<p class="official-entry__label"><strong>官方网址 · SakuraCat</strong></p>
+<p class="official-entry__action"><a class="official-cta" href="https://c4-sakuracat.com/register?code=Mcum7KWO" target="_blank" rel="noopener"><strong>进入官网 · 注册 / 登录 →</strong></a></p>
+<p class="official-entry__domain">c4-sakuracat.com</p>
+</div>
+
 > **一句话结论**：SakuraCat 是本表地区覆盖最广、线路类型写得最清楚的一家（官方自己给出 **IEPL 专线 > 中转 > 直连** 的体验排序），¥8.8 就有 95G；**但不提供试用、不支持原路退款，且可用性投诉从 2025 年一直持续到 2026 年 9 月**。买它之前，先接受"买定离手"。
 
 **综合分 59 / 100**（价格 4 · 纯净度 3 · 晚高峰速度 2 · 覆盖 3 · 稳定性售后 2 · 易用性 4）。口径见 [系列总览](README.md)。

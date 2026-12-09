@@ -1,5 +1,11 @@
 # iKuuu VPN Gemini 可用节点与通过性测试 免费日本和 VIP 详评
 
+<div class="official-entry">
+<p class="official-entry__label"><strong>官方网址 · iKuuu VPN</strong></p>
+<p class="official-entry__action"><a class="official-cta" href="https://ikuuu.top/auth/register?code=ZW0T" target="_blank" rel="noopener"><strong>进入官网 · 注册 / 登录 →</strong></a></p>
+<p class="official-entry__domain">ikuuu.top</p>
+</div>
+
 > **一句话定位** · iKuuu 的特点是可以从免费日本节点开始，面板记录里还有 ¥1 的 VIP 一日体验。付费后能选更多地区，但同样传输 10 GB，用不同节点可能只扣 8 GB，也可能扣 20 GB。实际开销要看自己常用节点的倍率。
 
 **待实测** · 2026-11-10 核对官网入口、客户端文档和服务条款。价格、倍率来自 9 月 3 日的第三方面板记录，11 月的公开检测用于观察订阅里的节点与协议。本文综合分待补。[面板记录](https://www.jichangtuijian.live/pianyijichang/ikuuu) · [公开订阅检测](https://cejichang.com/airports/ikuuu)

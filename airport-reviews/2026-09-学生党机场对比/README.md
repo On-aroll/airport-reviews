@@ -1,5 +1,24 @@
 # 学生党机场与 Gemini 通过性对比 节点选择和测试方法
 
+<div class="official-directory">
+<p class="official-entry__label"><strong>官网直达 · 注册 / 登录</strong></p>
+<div class="official-featured">
+<a class="official-cta" href="https://ikuuu.top/auth/register?code=ZW0T" target="_blank" rel="noopener"><strong>iKuuu VPN 官网 ↗</strong></a>
+<a class="official-cta" href="https://getmesl.com/#/register?code=wCKFzQ5N" target="_blank" rel="noopener"><strong>MESL 官网 ↗</strong></a>
+<a class="official-cta" href="https://web.marslinkvpn.com/register?share_id=f85cd530-5714-4741-9f63-0f7789b43886" target="_blank" rel="noopener"><strong>MarsLink 火星链 官网 ↗</strong></a>
+</div>
+<div class="official-more">
+<a class="official-shortcut" href="https://ok.riolu.work/register?aff=11C7mKdr" target="_blank" rel="noopener">精灵学院 Riolu.443 官网 ↗</a>
+<a class="official-shortcut" href="https://jkljkp0j.feimaogfttt1.sbs/#/?code=fEzv1bw6" target="_blank" rel="noopener">飞猫云 官网 ↗</a>
+<a class="official-shortcut" href="https://dash.pqjc.site/register?code=JsklP2Ts&amp;cover=sfw" target="_blank" rel="noopener">赔钱机场 官网 ↗</a>
+<a class="official-shortcut" href="https://xn--1-q07a56pdss.com/#/register?code=wKfsFptg" target="_blank" rel="noopener">一元机场 官网 ↗</a>
+<a class="official-shortcut" href="https://xn--9kqs1lo79d.com/#/register?code=jG8DfxcU" target="_blank" rel="noopener">吹雪云 官网 ↗</a>
+<a class="official-shortcut" href="https://c4-sakuracat.com/register?code=Mcum7KWO" target="_blank" rel="noopener">SakuraCat 官网 ↗</a>
+<a class="official-shortcut" href="https://geph.io" target="_blank" rel="noopener">迷雾通 Geph 官网 ↗</a>
+<a class="official-shortcut" href="https://sufe.us/register?code=qghwHQEP" target="_blank" rel="noopener">苏菲家宽 官网 ↗</a>
+</div>
+</div>
+
 > 面向预算敏感的学生用户：主力需求是 AI 工具不降智，其次查文献、拉 GitHub/npm 依赖，再看流媒体。
 > **一句话结论**：想让 AI 不降智，就把预算留给带家宽 / ISP 出口的站；想省钱，就把低价站当下载备胎，别在上面注册重要的 AI 账号；**不管选哪家，只月付。**
 

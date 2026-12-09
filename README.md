@@ -1,5 +1,24 @@
 # Gemini 机场评测与通过性测试合集
 
+<div class="official-directory">
+<p class="official-entry__label"><strong>官网直达 · 注册 / 登录</strong></p>
+<div class="official-featured">
+<a class="official-cta" href="https://ikuuu.top/auth/register?code=ZW0T" target="_blank" rel="noopener"><strong>iKuuu VPN 官网 ↗</strong></a>
+<a class="official-cta" href="https://getmesl.com/#/register?code=wCKFzQ5N" target="_blank" rel="noopener"><strong>MESL 官网 ↗</strong></a>
+<a class="official-cta" href="https://web.marslinkvpn.com/register?share_id=f85cd530-5714-4741-9f63-0f7789b43886" target="_blank" rel="noopener"><strong>MarsLink 火星链 官网 ↗</strong></a>
+</div>
+<div class="official-more">
+<a class="official-shortcut" href="https://ok.riolu.work/register?aff=11C7mKdr" target="_blank" rel="noopener">精灵学院 Riolu.443 官网 ↗</a>
+<a class="official-shortcut" href="https://jkljkp0j.feimaogfttt1.sbs/#/?code=fEzv1bw6" target="_blank" rel="noopener">飞猫云 官网 ↗</a>
+<a class="official-shortcut" href="https://dash.pqjc.site/register?code=JsklP2Ts&amp;cover=sfw" target="_blank" rel="noopener">赔钱机场 官网 ↗</a>
+<a class="official-shortcut" href="https://xn--1-q07a56pdss.com/#/register?code=wKfsFptg" target="_blank" rel="noopener">一元机场 官网 ↗</a>
+<a class="official-shortcut" href="https://xn--9kqs1lo79d.com/#/register?code=jG8DfxcU" target="_blank" rel="noopener">吹雪云 官网 ↗</a>
+<a class="official-shortcut" href="https://c4-sakuracat.com/register?code=Mcum7KWO" target="_blank" rel="noopener">SakuraCat 官网 ↗</a>
+<a class="official-shortcut" href="https://geph.io" target="_blank" rel="noopener">迷雾通 Geph 官网 ↗</a>
+<a class="official-shortcut" href="https://sufe.us/register?code=qghwHQEP" target="_blank" rel="noopener">苏菲家宽 官网 ↗</a>
+</div>
+</div>
+
 <div align="center">
 
 **Gemini 可用节点 · AI Studio 与 API 测试 · 学生党机场对比**

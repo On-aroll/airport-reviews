@@ -1,5 +1,11 @@
 # MESL Gemini 可用节点与 AI Studio 测试 套餐和出口详评
 
+<div class="official-entry">
+<p class="official-entry__label"><strong>官方网址 · MESL</strong></p>
+<p class="official-entry__action"><a class="official-cta" href="https://getmesl.com/#/register?code=wCKFzQ5N" target="_blank" rel="noopener"><strong>进入官网 · 注册 / 登录 →</strong></a></p>
+<p class="official-entry__domain">getmesl.com</p>
+</div>
+
 > **一句话定位** · 官网公开的普通月付从 ¥50 / 200 GB 起。它的特点是地区选择较多，电脑、手机、Apple TV 和 OpenWrt 都有客户端，同一账号可在多种设备上自动获取配置。决定要不要付这笔月费，先看常用出口、实际扣量和自己的设备组合。
 
 **待实测** · 2026-11-10 核对官网价格、客户端和 10 月 27 日生效的条款。下文区分公开定价、第三方后台截图与 11 月订阅样本，综合分待补。[MESL 官网](https://mesl.cloud/) · [服务条款](https://tos.meslcloud.com/terms?lang=zh)

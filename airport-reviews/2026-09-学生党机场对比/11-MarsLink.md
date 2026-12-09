@@ -1,10 +1,16 @@
 # MarsLink 火星链 Gemini 可用性与 API 接入测试 双计费详评
 
+<div class="official-entry">
+<p class="official-entry__label"><strong>官方网址 · MarsLink 火星链</strong></p>
+<p class="official-entry__action"><a class="official-cta" href="https://web.marslinkvpn.com/register?share_id=f85cd530-5714-4741-9f63-0f7789b43886" target="_blank" rel="noopener"><strong>进入官网 · 注册 / 登录 →</strong></a></p>
+<p class="official-entry__domain">web.marslinkvpn.com</p>
+</div>
+
 > **适合先关注的人群** · 经常在电脑上查资料、拉 Git 仓库和下载开发依赖，可以先看约 29 元的不限流量月包。只偶尔连接、希望分几个月用完同一份额度，可以比较不限期流量包。MarsLink 的另一项特点是官方客户端提供命令行代理、HTTP / HTTPS / SOCKS5 和虚拟网卡模式。[官网产品介绍](https://web.marslinkvpn.com/)
 
 **资料核对日期为 2026-11-26，网络体验待实测。** 价格采用官网当日显示的“约”数，付款金额以订单为准。下文解释套餐、使用方法和条款，综合评分待实际连接记录补齐。
 
-[官方网址](https://web.marslinkvpn.com/register?share_id=f85cd530-5714-4741-9f63-0f7789b43886) · [官网教程与帮助](https://web.marslinkvpn.com/help)
+[官网教程与帮助](https://web.marslinkvpn.com/help)
 
 ## Gemini 通过性测试
 
